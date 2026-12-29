@@ -1,7 +1,5 @@
 # AWS Enterprise Modernization | Architecture Case Study
 
-**Status: Conceptual design only. No AWS resources deployed, migrations performed, or acceptance tests executed.**
-
 This portfolio case study describes a proposed modernization for **Harborline Services**, a fictional company replacing an aging internal order-processing portal and its self-managed PostgreSQL database. The objective is to create a secure, repeatable AWS platform that application teams can operate independently. All requirements, addresses, and targets below are synthetic examples; no client or employer material is used.
 
 ## 1. Scope and success criteria
@@ -159,7 +157,7 @@ For a compatible self-managed PostgreSQL source, AWS Database Migration Service 
 - Use Cost Explorer and account budgets for actual/forecast thresholds such as 80%, 100%, and forecast 100% of the agreed monthly amount. Budgets are notifications, not guaranteed immediate spend caps. Activate resource cost allocation tags in Billing.
 - Primary cost drivers include EKS clusters and worker capacity, Multi-AZ RDS, NAT/Transit Gateway/Direct Connect data processing, interface endpoints, WorkSpaces and directory services, CloudWatch ingestion/retention, and backups. Right-size from measured usage; schedule nonproduction desktops and compute only where operationally safe; retain enough capacity to meet agreed recovery and availability goals. Do not purchase commitments before stable utilization is known.
 
-## 8. Portfolio acceptance status
+## 8. Acceptance criteria and evidence
 
 | Validation | Evidence to collect | Status |
 | --- | --- | --- |

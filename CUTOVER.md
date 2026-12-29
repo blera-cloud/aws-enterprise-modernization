@@ -1,6 +1,6 @@
 # Cutover and acceptance plan (proposed)
 
-**Design-only supplement. No commands, cloud changes, migration, or acceptance tests have been executed.** Use only with prior authorization in a sandbox or approved change window; all examples refer to the fictional Harborline Services architecture.
+Use this proposed cutover plan only with prior authorization in a sandbox or approved change window; all examples refer to the fictional Harborline Services architecture.
 
 ## Readiness and ownership
 
